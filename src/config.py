@@ -11,3 +11,8 @@ DB_CONFIG = {
     "user": "heartbeat_user",
     "password": "heartbeat_pass",
 }
+
+NUM_CUSTOMERS = 5
+MIN_VALID_HEART_RATE = 30
+MAX_VALID_HEART_RATE = 220
+ANOMALY_PROBABILITY = 0.02
